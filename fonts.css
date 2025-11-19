@@ -1,0 +1,24 @@
+@font-face {
+    font-family: 'Open Sans Condensed';
+    src: url('./fonts/opensanscondensed-regular.ttf');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Open Sans Condensed';
+    src: url('./fonts/OpenSansCondensed-Bold.ttf');
+    font-weight: bold;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Open Sans Condensed';
+    src: url('./fonts/OpenSansCondensed-Light.ttf');
+    font-weight: lighter;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Open Sans Condensed';
+    src: url('./fonts/OpenSansCondensed-LightItalic.ttf');
+    font-weight: lighter;
+    font-style: italic;
+}
