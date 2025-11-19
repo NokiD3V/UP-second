@@ -78,9 +78,16 @@ header .slider .slider__btns{
     display: flex;
     justify-content: space-between;
     margin-top: 35px;
+    gap: 25px;
 }
 header .slider .slider__btns > div:hover{
     cursor: pointer;
+}
+header .slider .slider__btns > div{
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-family: 'Open Sans Condensed';
 }
 header .content .information{
     width: 540px;
@@ -794,4 +801,5 @@ main .production{
     footer{
         width: calc(100% - 66px);
     }
+
 }
